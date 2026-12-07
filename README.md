@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> 本仓库已合并至统一主仓库 **[ZeroDevi1/Vela](https://github.com/ZeroDevi1/Vela)** 的 [`apple/`](https://github.com/ZeroDevi1/Vela/tree/main/apple) 目录，后续所有更新与发布均在主仓库进行。本仓库已归档以保留历史记录与过往 Release。
+
 <p align="center">
   <img src="Vela/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png" alt="Vela" width="140">
 </p>
